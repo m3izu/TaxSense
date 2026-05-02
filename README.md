@@ -144,20 +144,6 @@ TaxSense CDO follows a **Multi-Agent System (MAS)** architecture with three spec
 - A modern web browser (Chrome, Edge, Firefox)
 - *(Optional but recommended)* A **Google Gemini API key** for full AI features
 
-### 3.2 Running the Application
-
-```bash
-# Navigate to the project directory
-cd z:\TaxSense
-
-# Install dependencies (first time only)
-npm install
-
-# Start the development server
-npm run dev
-```
-
-The app will be available at: **http://localhost:5173**
 
 ### 3.3 Logging In
 
