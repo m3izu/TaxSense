@@ -1,0 +1,85 @@
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gradient-primary);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.stat-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+.stat-card:hover::before { opacity: 1; }
+
+.stat-card--primary::before { background: var(--gradient-primary); opacity: 1; }
+.stat-card--emerald::before { background: var(--gradient-emerald); opacity: 1; }
+.stat-card--rose::before { background: var(--gradient-rose); opacity: 1; }
+.stat-card--amber::before { background: var(--gradient-amber); opacity: 1; }
+.stat-card--teal::before { background: var(--gradient-teal); opacity: 1; }
+
+.stat-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.stat-card-icon {
+  width: 38px; height: 38px;
+  background: rgba(99, 102, 241, 0.12);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--accent-primary);
+}
+
+.stat-card--emerald .stat-card-icon { background: rgba(16,185,129,0.12); color: var(--accent-emerald); }
+.stat-card--rose .stat-card-icon { background: rgba(244,63,94,0.12); color: var(--accent-rose); }
+.stat-card--amber .stat-card-icon { background: rgba(245,158,11,0.12); color: var(--accent-amber); }
+.stat-card--teal .stat-card-icon { background: rgba(6,182,212,0.12); color: var(--accent-teal); }
+
+.stat-card-trend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trend-up { color: var(--accent-emerald); }
+.trend-down { color: var(--accent-rose); }
+
+.stat-card-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -1px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.stat-card-subtitle {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
